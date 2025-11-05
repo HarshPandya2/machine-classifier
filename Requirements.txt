@@ -1,0 +1,5 @@
+tensorflow
+numpy
+icrawler
+split-folders
+Pillow

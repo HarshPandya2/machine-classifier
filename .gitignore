@@ -1,0 +1,36 @@
+Python
+pycache/
+*.pyc
+*.pyo
+*.pyd
+Virtual Environments
+venv/
+env/
+*.env
+.env
+IDE / Editor
+.vscode/
+.idea/
+ML Data & Models
+---
+These files are large and should not be tracked by Git.
+---
+*.keras
+*.h5
+*.tflite
+*.pb
+Data Folders
+---
+The raw and processed datasets should not be uploaded.
+---
+ML Dataset/
+ML_SPLIT/
+data/
+split_data/
+Absolute Path Folders (from scripts)
+E:/ML_Training/
+E:/ML_SPLIT/
+E:/ML Dataset/
+OS / Other
+.DS_Store
+Thumbs.db
